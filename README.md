@@ -1,39 +1,12 @@
-
 # Hong Nhung
 
 **Backend Developer**
 
-Building reliable systems, one step at a time.
+### About Me
 
----
+I am focused on backend development, with an interest in building reliable, scalable, and maintainable software systems. I value clean code, well-designed architecture, and continuous professional growth.
 
-### About
-
-I'm a developer focused on backend development, 
-with an interest in building reliable, maintainable, 
-and scalable software systems.
-
-I value clean code, thoughtful architecture, 
-and continuous learning.
-
-### Technical Interests
-
-- Backend Development & RESTful APIs
-- Database Design and Management
-- Software Architecture
-- System Design
-
-### Technologies
-
-![Java](https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-161b22?style=flat-square&logo=springboot)
-![MySQL](https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql)
-![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git)
-![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker)
-![Postman](https://img.shields.io/badge/Postman-161b22?style=flat-square&logo=postman)
-
-### Contact
-
-- GitHub: [pthongnhung](https://github.com/pthongnhung)
-- Email: pthongnhung13122006@gmail.com
-
+- **Currently working on:** Developing backend systems using Java and Spring Boot, integrating AI into web applications, and automating deployments through CI/CD pipelines.
+- **Currently learning:** Advanced Java and Spring Boot, Microservices, Distributed Systems, System Design, Backend Performance Optimization, DevOps, and Cloud Infrastructure.
+- **Language learning:** Japanese (JLPT N3).
+- **Career objective:** To become a skilled Backend Engineer with a strong foundation in software architecture, database management, and system performance.
