@@ -1,58 +1,45 @@
 
 # Hong Nhung
 
-**Backend Developer | Software Engineering**
-
-Focused on building reliable, scalable, and maintainable systems.
+**Backend Developer**
 
 ---
 
-### About
+## About Me
 
-I am a developer focused on backend engineering, with a particular
-interest in software architecture, system performance, and reliability.
+I'm **Hong Nhung**, a Backend Developer focused on building reliable, scalable, and maintainable software systems with **Java & Spring Boot**.
 
-My current work involves developing backend services using Java and
-Spring Boot, integrating AI capabilities into web applications, and
-automating deployment processes through CI/CD pipelines.
+- **Current Work:** Backend development, AI-integrated web applications, and CI/CD automation.
+- **Currently Learning:** Advanced Java & Spring Boot, Microservices, Distributed Systems, System Design, DevOps, and Cloud Infrastructure.
+- **Technical Interests:** Software architecture, database design, and backend performance optimization.
+- **Career Objective:** Develop strong expertise in backend engineering and scalable system architecture.
+- **Languages:** Currently studying Japanese (JLPT N3).
 
-I am currently deepening my knowledge of advanced Java and Spring Boot,
-microservices, distributed systems, system design, backend performance
-optimization, and cloud infrastructure.
+---
 
-Alongside my technical development, I am studying Japanese (JLPT N3).
+## Tech Stack
 
-I value clean code, thoughtful architecture, and continuous
-professional growth.
+### Backend Engineering *(Primary Focus)*
 
-### Technical Interests
+![Backend](https://skillicons.dev/icons?i=java,spring&theme=dark)
 
-- Backend Engineering & RESTful API Development
-- Software Architecture & System Design
-- Microservices & Distributed Systems
-- Database Design & Performance Optimization
-- DevOps, CI/CD & Cloud Infrastructure
-- AI Integration in Web Applications
+- **Core & Frameworks:** Java, Spring Boot, RESTful APIs.
 
-### Technologies
+### Database
 
-**Languages & Frameworks**
+![Database](https://skillicons.dev/icons?i=mysql&theme=dark)
 
-![Java](https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-161b22?style=flat-square&logo=springboot)
+- **Database Management:** MySQL, relational database design.
 
-**Databases**
+### Development Tools & DevOps
 
-![MySQL](https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql)
+![Tools](https://skillicons.dev/icons?i=git,github,docker,postman&theme=dark)
 
-**Development Tools & DevOps**
+- **Tools & Practices:** Git, GitHub, Docker, Postman, CI/CD.
 
-![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github)
-![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker)
-![Postman](https://img.shields.io/badge/Postman-161b22?style=flat-square&logo=postman)
+---
 
-### Contact
+## Contact
 
-- GitHub: [pthongnhung](https://github.com/pthongnhung)
-- Email: pthongnhung@gmail.com
+- **GitHub:** [pthongnhung](https://github.com/pthongnhung)
+- **Email:** pthongnhung13122006@gmail.com
