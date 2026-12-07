@@ -1,12 +1,58 @@
+
 # Hong Nhung
 
-**Backend Developer**
+**Backend Developer | Software Engineering**
 
-### About Me
+Focused on building reliable, scalable, and maintainable systems.
 
-I am focused on backend development, with an interest in building reliable, scalable, and maintainable software systems. I value clean code, well-designed architecture, and continuous professional growth.
+---
 
-- **Currently working on:** Developing backend systems using Java and Spring Boot, integrating AI into web applications, and automating deployments through CI/CD pipelines.
-- **Currently learning:** Advanced Java and Spring Boot, Microservices, Distributed Systems, System Design, Backend Performance Optimization, DevOps, and Cloud Infrastructure.
-- **Language learning:** Japanese (JLPT N3).
-- **Career objective:** To become a skilled Backend Engineer with a strong foundation in software architecture, database management, and system performance.
+### About
+
+I am a developer focused on backend engineering, with a particular
+interest in software architecture, system performance, and reliability.
+
+My current work involves developing backend services using Java and
+Spring Boot, integrating AI capabilities into web applications, and
+automating deployment processes through CI/CD pipelines.
+
+I am currently deepening my knowledge of advanced Java and Spring Boot,
+microservices, distributed systems, system design, backend performance
+optimization, and cloud infrastructure.
+
+Alongside my technical development, I am studying Japanese (JLPT N4).
+
+I value clean code, thoughtful architecture, and continuous
+professional growth.
+
+### Technical Interests
+
+- Backend Engineering & RESTful API Development
+- Software Architecture & System Design
+- Microservices & Distributed Systems
+- Database Design & Performance Optimization
+- DevOps, CI/CD & Cloud Infrastructure
+- AI Integration in Web Applications
+
+### Technologies
+
+**Languages & Frameworks**
+
+![Java](https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-161b22?style=flat-square&logo=springboot)
+
+**Databases**
+
+![MySQL](https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql)
+
+**Development Tools & DevOps**
+
+![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github)
+![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker)
+![Postman](https://img.shields.io/badge/Postman-161b22?style=flat-square&logo=postman)
+
+### Contact
+
+- GitHub: [pthongnhung](https://github.com/pthongnhung)
+- Email: YOUR_EMAIL
