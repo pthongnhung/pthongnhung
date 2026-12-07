@@ -1,16 +1,39 @@
-## Hi there 👋
 
-<!--
-**pthongnhung/pthongnhung** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hong Nhung
 
-Here are some ideas to get you started:
+**Backend Developer**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building reliable systems, one step at a time.
+
+---
+
+### About
+
+I'm a developer focused on backend development, 
+with an interest in building reliable, maintainable, 
+and scalable software systems.
+
+I value clean code, thoughtful architecture, 
+and continuous learning.
+
+### Technical Interests
+
+- Backend Development & RESTful APIs
+- Database Design and Management
+- Software Architecture
+- System Design
+
+### Technologies
+
+![Java](https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-161b22?style=flat-square&logo=springboot)
+![MySQL](https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql)
+![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git)
+![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker)
+![Postman](https://img.shields.io/badge/Postman-161b22?style=flat-square&logo=postman)
+
+### Contact
+
+- GitHub: [pthongnhung](https://github.com/pthongnhung)
+- Email: YOUR_EMAIL
+
