@@ -20,7 +20,7 @@ I am currently deepening my knowledge of advanced Java and Spring Boot,
 microservices, distributed systems, system design, backend performance
 optimization, and cloud infrastructure.
 
-Alongside my technical development, I am studying Japanese (JLPT N4).
+Alongside my technical development, I am studying Japanese (JLPT N3).
 
 I value clean code, thoughtful architecture, and continuous
 professional growth.
@@ -55,4 +55,4 @@ professional growth.
 ### Contact
 
 - GitHub: [pthongnhung](https://github.com/pthongnhung)
-- Email: YOUR_EMAIL
+- Email: pthongnhung@gmail.com
